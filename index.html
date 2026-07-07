@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Omar Reda — Data Analyst portfolio. Python, SQL, Tableau, and Power BI expert turning messy data into clear business insights.">
+  <meta name="keywords" content="Omar Reda, Data Analyst, Python, SQL, Power BI, Tableau, Data Visualization, Business Intelligence, Portfolio">
+  <meta name="author" content="Omar Reda">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Omar Reda | Data Analyst Portfolio">
+  <meta property="og:description" content="Data Analyst skilled in Python, SQL, Tableau, and Power BI. Turning messy data into clear insights.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://omarreda.dev">
+  <meta property="og:image" content="images/profile.png">
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <title>Omar Reda | Data Analyst</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">Omar<span>Reda</span></a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#contact" class="nav__link">Get In Touch</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HOME / HERO ========== -->
+    <section class="hero section" id="home">
+      <div class="hero__shapes">
+        <div class="shape shape--1"></div>
+        <div class="shape shape--2"></div>
+        <div class="shape shape--3"></div>
+        <div class="floating-icon floating-icon--1"><i class="fab fa-python"></i></div>
+        <div class="floating-icon floating-icon--2"><i class="fas fa-chart-line"></i></div>
+        <div class="floating-icon floating-icon--3"><i class="fas fa-database"></i></div>
+        <div class="floating-icon floating-icon--4"><i class="fas fa-chart-pie"></i></div>
+      </div>
+
+      <div class="hero__container container">
+        <div class="hero__content reveal">
+          <p class="hero__greeting">Hello, Welcome</p>
+          <h1 class="hero__title">I'm <span class="highlight">Omar Reda</span></h1>
+          <h2 class="hero__typing">
+            <span id="typing-text"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero__bio">
+            Data Analyst skilled in Python, SQL, Tableau, and Power BI.
+            I turn messy data into clear insights that help businesses grow.
+            Passionate about data storytelling, visualization, and solving real-world problems through analytics.
+          </p>
+          <div class="hero__buttons">
+            <a href="images/cv.pdf" class="btn btn--primary" download>
+              <i class="fas fa-download"></i> Download CV
+            </a>
+            <a href="#projects" class="btn btn--outline">
+              <i class="fas fa-folder-open"></i> View Projects
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__image reveal reveal--delay">
+          <div class="hero__image-wrapper">
+            <!-- Replace with your image -->
+          
+            <img src="images/home.jpg" alt="Omar Reda">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">About Me</h2>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              I'm a Data Analyst who sees beauty in spreadsheets and stories in scatter plots.
+              Armed with Python, SQL, Power BI, and an insatiable curiosity, I explore datasets
+              like a detective solving a mystery—always asking "why," "how," and "what if."
+            </p>
+            <p>
+              I don't just crunch numbers. I dig deeper. I find the outliers that others overlook,
+              the trends that others dismiss, and the opportunities that others miss. Then, I turn
+              them into clear, visual stories that anyone can understand.
+            </p>
+          </div>
+          <div class="about__image reveal reveal--delay">
+            <div class="about__image-wrapper glass-card">
+              <!-- Replace with your image -->
+              <img src="images/about.jpg" alt="Omar Reda working on data analysis">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="education section" id="education">
+      <div class="container">
+        <h2 class="section__title reveal">Education</h2>
+        <div class="timeline">
+          <div class="timeline__item reveal">
+            <div class="timeline__icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="timeline__content glass-card">
+              <h3 class="timeline__degree">Bachelor of Science in Computer Science</h3>
+              <p class="timeline__institution">Zagazig University – Faculty of Computers and Informatics</p>
+              <ul class="timeline__details">
+                <li><strong>Major:</strong> Information Systems</li>
+                <li><strong>Location:</strong> Zagazig, Egypt</li>
+                <li><strong>Period:</strong> 2020 – 2024</li>
+                <li><strong>Overall Grade:</strong> Very Good</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal">Skills</h2>
+        <div class="skills__grid">
+          <div class="skill-card glass-card reveal">
+            <i class="fab fa-python"></i>
+            <h3>Python</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-database"></i>
+            <h3>SQL</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-chart-bar"></i>
+            <h3>Power BI</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-chart-area"></i>
+            <h3>Tableau</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-server"></i>
+            <h3>MySQL</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-lightbulb"></i>
+            <h3>Problem Solving</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-book-open"></i>
+            <h3>Storytelling</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-comments"></i>
+            <h3>Communication</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-square-root-alt"></i>
+            <h3>Statistics</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-flask"></i>
+            <h3>A/B Testing</h3>
+          </div>
+          <div class="skill-card glass-card reveal">
+            <i class="fas fa-search"></i>
+            <h3>Data Mining</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">Projects</h2>
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-card__image">
+              <!-- Replace with your project image -->
+              <img src="images/project1.png" alt="Sales Performance Dashboard">
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Sales Performance Dashboard</h3>
+              <p class="project-card__desc">
+                A leading retail company was struggling to track its sales performance across multiple
+                branches and product categories. Reports were generated manually using Excel, taking up
+                to 5 days to complete. Management needed a real-time solution to monitor KPIs and make
+                faster decisions.
+              </p>
+              <div class="project-card__tools">
+                <span class="tool-tag">SQL</span>
+                <span class="tool-tag">Power BI</span>
+                <span class="tool-tag">Excel</span>
+              </div>
+              <a href="#" class="btn btn--primary btn--sm">
+                <i class="fas fa-external-link-alt"></i> View Project
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-card__image">
+              <!-- Replace with your project image -->
+              <img src="images/project2.png" alt="Customer Segmentation Using K-Means Clustering">
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Customer Segmentation Using K-Means Clustering</h3>
+              <p class="project-card__desc">
+                A mid-sized e-commerce company wanted to understand its customer base better.
+                They had customer transaction data but no clear understanding of different customer
+                segments. Marketing campaigns were one-size-fits-all, resulting in low engagement rates.
+                The goal was to segment customers into distinct groups for personalized marketing.
+              </p>
+              <div class="project-card__tools">
+                <span class="tool-tag">Pandas</span>
+                <span class="tool-tag">NumPy</span>
+                <span class="tool-tag">Scikit-learn</span>
+                <span class="tool-tag">Matplotlib</span>
+                <span class="tool-tag">Seaborn</span>
+              </div>
+              <a href="#" class="btn btn--primary btn--sm">
+                <i class="fas fa-external-link-alt"></i> View Project
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <h2 class="section__title reveal">Testimonials</h2>
+        <div class="testimonial-slider reveal">
+          <div class="testimonial-slider__track" id="testimonial-track">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <div class="testimonial-card glass-card">
+                <div class="testimonial-card__avatar">
+                  <img src="https://ui-avatars.com/api/?name=Sarah+Mitchell&background=629584&color=fff&size=80" alt="Sarah Mitchell">
+                </div>
+                <div class="testimonial-card__stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-card__text">
+                  "Omar transformed our scattered sales data into a stunning Power BI dashboard
+                  that our entire leadership team now relies on daily. His ability to translate
+                  complex analytics into actionable insights is exceptional."
+                </p>
+                <h4 class="testimonial-card__name">Sarah Mitchell</h4>
+                <p class="testimonial-card__role">Operations Director, RetailCo</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-card glass-card">
+                <div class="testimonial-card__avatar">
+                  <img src="https://ui-avatars.com/api/?name=James+Okonkwo&background=243642&color=E2F1E7&size=80" alt="James Okonkwo">
+                </div>
+                <div class="testimonial-card__stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-card__text">
+                  "The customer segmentation project Omar delivered exceeded our expectations.
+                  Our marketing engagement rates jumped 40% after implementing his cluster-based
+                  targeting strategy. A true data professional."
+                </p>
+                <h4 class="testimonial-card__name">James Okonkwo</h4>
+                <p class="testimonial-card__role">Marketing Manager, ShopEase</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-card glass-card">
+                <div class="testimonial-card__avatar">
+                  <img src="https://ui-avatars.com/api/?name=Elena+Rodriguez&background=629584&color=fff&size=80" alt="Elena Rodriguez">
+                </div>
+                <div class="testimonial-card__stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-card__text">
+                  "Working with Omar on our EDA project was a game-changer. He uncovered trends
+                  we had completely overlooked and presented them in visuals that made decision-making
+                  effortless for our non-technical stakeholders."
+                </p>
+                <h4 class="testimonial-card__name">Elena Rodriguez</h4>
+                <p class="testimonial-card__role">CEO, DataFlow Solutions</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slider__dots" id="testimonial-dots">
+            <button class="dot active" aria-label="Testimonial 1"></button>
+            <button class="dot" aria-label="Testimonial 2"></button>
+            <button class="dot" aria-label="Testimonial 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <h2 class="section__title reveal">Services</h2>
+        <div class="services__grid">
+          <div class="service-card glass-card reveal">
+            <i class="fas fa-broom"></i>
+            <h3>Data Cleaning &amp; Preparation</h3>
+          </div>
+          <div class="service-card glass-card reveal">
+            <i class="fas fa-microscope"></i>
+            <h3>Exploratory Data Analysis (EDA)</h3>
+          </div>
+          <div class="service-card glass-card reveal">
+            <i class="fas fa-tachometer-alt"></i>
+            <h3>Dashboard Development</h3>
+          </div>
+          <div class="service-card glass-card reveal">
+            <i class="fas fa-chart-pie"></i>
+            <h3>Data Visualization</h3>
+          </div>
+          <div class="service-card glass-card reveal">
+            <i class="fas fa-code"></i>
+            <h3>SQL Query Writing</h3>
+          </div>
+          <div class="service-card glass-card reveal">
+            <i class="fas fa-brain"></i>
+            <h3>Business Intelligence</h3>
+          </div>
+          <div class="service-card glass-card reveal">
+            <i class="fas fa-calculator"></i>
+            <h3>Statistical Analysis</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__header reveal">
+          <h2 class="section__title">Have a project in mind?</h2>
+          <p class="contact__subtitle">
+            Let's talk about how I can help you with your data needs.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__cards reveal">
+            <a href="mailto:engeldeep12@gmail.com" class="contact-card glass-card">
+              <i class="fas fa-envelope"></i>
+              <h3>Email</h3>
+              <p>engeldeep12@gmail.com</p>
+            </a>
+            <a href="tel:+201509992892" class="contact-card glass-card">
+              <i class="fab fa-whatsapp"></i>
+              <h3>Phone / WhatsApp</h3>
+              <p>01509992892</p>
+            </a>
+            <a href="https://www.linkedin.com/in/omar-reda-5a948a256/?locale=ar" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
+              <i class="fab fa-linkedin"></i>
+              <h3>LinkedIn</h3>
+              <p>Connect with me</p>
+            </a>
+          </div>
+
+          <form class="contact-form glass-card reveal reveal--delay" id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <h3>Omar Reda</h3>
+        <p>Data Analyst</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__social">
+        <h4>Follow Me</h4>
+        <div class="social-icons">
+          <a href="mailto:engeldeep12@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/omar-reda-5a948a256/?locale=ar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://wa.me/201509992892" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom container">
+      <p>&copy; 2026 Omar Reda. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
